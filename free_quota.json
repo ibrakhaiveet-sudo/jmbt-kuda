@@ -1,3 +1,12 @@
 {
-  "quotas": {}
+  "quotas": {
+    "9271315670": {
+      "addUsed": 0,
+      "delUsed": 0
+    },
+    "8154493012": {
+      "addUsed": 1,
+      "delUsed": 0
+    }
+  }
 }
